@@ -31,4 +31,4 @@ My portfolio site: a dot-matrix intro, gothic dot backgrounds drawn in code, and
 
 ## Outside of code
 
-Building PCs · guitar · boxing and the gym · cars · gaming · cosplay
+Building PCs · guitar · boxing · going to the gym · cars · gaming
