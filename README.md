@@ -23,6 +23,11 @@ My portfolio site: a dot-matrix intro, gothic dot backgrounds drawn in code, and
 - **Website for a DPF specialist:** [dpfspecialist.co.uk](https://www.dpfspecialist.co.uk/)
 - **CRM for Auto Assist Group:** a system to help the business track its customers
 
+### 📱 Social media management
+I've run Instagram accounts for local businesses:
+- **JLR specialist:** [@jlr.specialist](https://www.instagram.com/jlr.specialist/)
+- **DPF specialist:** [@dpf_specialist](https://www.instagram.com/dpf_specialist/)
+
 ---
 
 ## Tools I've built with
