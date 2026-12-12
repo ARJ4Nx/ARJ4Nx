@@ -1,6 +1,6 @@
 # Hi, I'm Arjan 👋
 
-Year 11 student from Kent who builds software for real businesses, using AI tools like Claude Code.
+**Developer & Founder of ReviewGateway.** Year 11 student from Kent who builds software for real businesses, using AI tools like Claude Code.
 
 I'm looking for a **Level 3 Software Development apprenticeship** from **September 2027**, at a startup, agency or AI company in Kent or London.
 
