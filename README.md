@@ -1,6 +1,6 @@
 # Hi, I'm Arjan 👋
 
-**Developer & Founder of ReviewGateway.** Year 11 student from Kent who builds software for real businesses, using AI tools like Claude Code.
+**Developer & Founder of ReviewGateway and studyed.** Year 11 student from Kent who builds software for real businesses, using AI tools like Claude Code.
 
 I'm looking for a **Level 3 Software Development apprenticeship** from **September 2027**, at a startup, agency or AI company in Kent or London.
 
@@ -15,6 +15,13 @@ NFC review cards for local businesses. Customers tap the card with their phone a
 - Owner dashboard with total reviews, average rating and latest feedback
 - Accounts and data with Supabase, subscriptions with Stripe
 - Live at [review-gateway.vercel.app](https://review-gateway.vercel.app)
+
+### ⭐ [studyed](https://github.com/ARJ4Nx/studyed): my own business, live
+A revision website for GCSE and A level students, designed first for people with ADHD and dyslexia. Pick your course and get colourful flashcards, quizzes and audio explanations, then ask the AI questions or ask it to change the cards.
+- Ready-made GCSE Biology, Chemistry and Physics courses, written from the official specifications and checked in code
+- AI helper that answers questions and edits cards with a preview and Undo, using the Claude API
+- Accounts and data with Supabase, built with Next.js and TypeScript
+- Live at [studyed.app](https://www.studyed.app)
 
 ### 🎨 [Portfolio](https://github.com/ARJ4Nx/Portfolio)
 My portfolio site: a dot-matrix intro, gothic dot backgrounds drawn in code, and a scroll-driven phone demo of ReviewGateway. Plain HTML, CSS and JavaScript.
@@ -32,7 +39,7 @@ I've run Instagram accounts for local businesses:
 
 ## Tools I've built with
 
-`React` · `Vite` · `Supabase` · `Stripe` · `Vercel` · `HTML` · `CSS` · `JavaScript` · `Claude Code`
+`React` · `Next.js` · `TypeScript` · `Vite` · `Supabase` · `Stripe` · `Vercel` · `HTML` · `CSS` · `JavaScript` · `Claude API` · `Claude Code`
 
 ## Outside of code
 
