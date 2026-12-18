@@ -16,12 +16,13 @@ NFC review cards for local businesses. Customers tap the card with their phone a
 - Accounts and data with Supabase, subscriptions with Stripe
 - Live at [review-gateway.vercel.app](https://review-gateway.vercel.app)
 
-### ⭐ [studyed](https://github.com/ARJ4Nx/studyed): my own business, live
-A revision website for GCSE and A level students, designed first for people with ADHD and dyslexia. Pick your course and get colourful flashcards, quizzes and audio explanations, then ask the AI questions or ask it to change the cards.
+### ⭐ [studyed](https://github.com/ARJ4Nx/studyed): my own project, in development
+A revision website for GCSE and A level students, designed first for people with ADHD and dyslexia. Pick your course and get colourful flashcards and quizzes, then ask the AI questions or ask it to change the cards.
 - Ready-made GCSE Biology, Chemistry and Physics courses, written from the official specifications and checked in code
 - AI helper that answers questions and edits cards with a preview and Undo, using the Claude API
 - Accounts and data with Supabase, built with Next.js and TypeScript
-- Live at [studyed.app](https://www.studyed.app)
+- Still being built: better audio explanations and more courses are next, then I plan to offer it to schools
+- Try it at [studyed.app](https://www.studyed.app)
 
 ### 🎨 [Portfolio](https://github.com/ARJ4Nx/Portfolio)
 My portfolio site: a dot-matrix intro, gothic dot backgrounds drawn in code, and a scroll-driven phone demo of ReviewGateway. Plain HTML, CSS and JavaScript.
